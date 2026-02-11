@@ -11,7 +11,6 @@ A FastAPI-based backend service that ingests IoT telemetry data via MQTT and exp
 - FastAPI
 - MQTT (paho-mqtt)
 - Pytest
-- Uvicorn
 
 ## Installation
 
